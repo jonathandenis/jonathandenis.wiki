@@ -11,7 +11,11 @@ As a condition of joining the firm, each lawyer is required to engage in communi
 <strong>For more information, contact:</strong>
 
 <strong>Jonathan Denis</strong>
-Guardian Law Group LLP &amp; Public Affairs
+
+Guardian Law Group LLP Public Affairs
+
 <a href="http://www.jonathandenis.com/" target="_blank">www.jonathandenis.com</a>
+
 101, 625 14 Street NW
+
 Calgary, AB T2N 2A1
